@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mi Proyecto</string>
+    <string name="greeting">¡Hola, bienvenido!</string>
+</resources>
